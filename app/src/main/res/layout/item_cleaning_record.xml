@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:layout_width="match_parent"
+    android:fitsSystemWindows="true"
+    android:layout_height="match_parent">
+
+    <!-- Unos datuma -->
+    <EditText
+        android:id="@+id/dateInput"
+        android:hint="Datum (dd.MM.yyyy)"
+        android:inputType="date"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="8dp"
+        android:background="@android:drawable/edit_text" />
+
+    <!-- Checkboxovi za tipove čišćenja -->
+    <CheckBox
+        android:id="@+id/checkDimnjak"
+        android:text="Dimnjak"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <CheckBox
+        android:id="@+id/checkDimnjakCentralni"
+        android:text="Dimnjak centralni"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <CheckBox
+        android:id="@+id/checkDimnjakPlinski"
+        android:text="Dimnjak plinski"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <CheckBox
+        android:id="@+id/checkDimnjakPlinskiCentralni"
+        android:text="Dimnjak plinski centralni"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <CheckBox
+        android:id="@+id/checkPecCentralna"
+        android:text="Peć centralna"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <CheckBox
+        android:id="@+id/checkStednjak"
+        android:text="Štednjak"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <CheckBox
+        android:id="@+id/checkKontrolaLozista"
+        android:text="Kontrola ložišta"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <!-- Gumb za spremanje -->
+    <Button
+        android:id="@+id/saveRecordBtn"
+        android:text="Spremi zapis"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="10dp"
+        android:layout_marginTop="8dp" />
+
+    <!-- RecyclerView za listu zapisa -->
+    <TextView
+        android:text="Postojeći zapisi:"
+        android:textStyle="bold"
+        android:layout_marginTop="16dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content" />
+
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recordsRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:scrollbars="vertical" />
+
+</LinearLayout>

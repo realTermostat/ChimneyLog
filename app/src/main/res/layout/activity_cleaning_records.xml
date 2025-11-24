@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/cleaningRecordsLayout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    android:fitsSystemWindows="true">
+
+    <!-- Lista svih zapisa za korisnika -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recordsRecyclerView"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:paddingBottom="8dp"/>
+
+    <!-- Forma za novi zapis -->
+    <EditText
+        android:id="@+id/dateInput"
+        android:hint="Datum (dd.MM.yyyy)"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+    <CheckBox
+        android:id="@+id/checkDimnjak"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Dimnjak"/>
+    <CheckBox
+        android:id="@+id/checkDimnjakCentralni"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Dimnjak centralni"/>
+    <CheckBox
+        android:id="@+id/checkDimnjakPlinski"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Plinski dimnjak"/>
+    <CheckBox
+        android:id="@+id/checkDimnjakPlinskiCentralni"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Plinski centralni dimnjak"/>
+    <CheckBox
+        android:id="@+id/checkPecCentralna"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Centralna peć"/>
+    <CheckBox
+        android:id="@+id/checkStednjak"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Štednjak"/>
+    <CheckBox
+        android:id="@+id/checkOdbijaKontrolu"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Odbija kontrolu"/>
+    <Button
+        android:id="@+id/saveRecordBtn"
+        android:text="Dodaj zapis"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"/>
+
+</LinearLayout>

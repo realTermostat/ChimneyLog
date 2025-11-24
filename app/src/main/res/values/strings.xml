@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Dimnjak Evidencija</string>
+    <string name="add_item">Dodaj korisnika</string>
+    <string name="new_record">Novi zapis</string>
+</resources>
